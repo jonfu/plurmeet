@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Plurmeet</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+		<string>location-services</string>
+		<string>bluetooth-le</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-central</string>
+		<string>bluetooth-peripheral</string>
+	</array>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Plurmeet uses your location on-device to cache last-known positions for your crew when you are nearby—even if cellular is congested. Location is encrypted before any peer or server sync.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Plurmeet uses Bluetooth to detect crew members nearby and exchange encrypted last-known positions without needing the internet.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Plurmeet advertises a crew presence beacon so friends running the app can find you nearby over Bluetooth.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Plurmeet uses the local network for optional foreground Multipeer sync of encrypted crew updates when phones are close.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_plurmeet-crew._tcp</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Plurmeet uses the camera to scan crew join QR codes.</string>
+</dict>
+</plist>
