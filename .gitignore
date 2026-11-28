@@ -1,0 +1,32 @@
+# macOS / IDE
+.DS_Store
+**/.DS_Store
+.idea/
+.cursor/
+*.iml
+
+# Env / secrets
+.env
+.env.*
+*.mobileprovision
+*.provisionprofile
+*.keystore
+
+# Xcode (also covered under ios/.gitignore)
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Android (also covered under android/.gitignore)
+.gradle/
+local.properties
+**/build/
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+/captures

@@ -1,0 +1,428 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		82CC97FC7DC7427CAABC7463 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414BA6C8B2944BB9960F2B04 /* ContentView.swift */; };
+		2628DB3791D94F95801F19EB /* CrewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1812209F2AAF471FB6406B03 /* CrewModels.swift */; };
+		CF8B189B0C794E3C8241B18A /* FestivalMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57CB8906EB4465BB5BC5503 /* FestivalMode.swift */; };
+		41C4331C971147CDA82322B5 /* PlurmeetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4613AF8F39094A678B437374 /* PlurmeetApp.swift */; };
+		9D4C3AD8EA904E54B7F26681 /* BLEPresenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A5985D1DA424CDDAF5121F9 /* BLEPresenceService.swift */; };
+		A9CCBE7E05E7449C969E2839 /* CrewCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2145869818F747389E406126 /* CrewCrypto.swift */; };
+		CB8AFF2C5CCF4258ADAE8700 /* CrewSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77856C7ECD54D64B21AFFBE /* CrewSessionStore.swift */; };
+		BCC2CF310A7341418205038E /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A09D9DB9E94D7FA865E539 /* KeychainStore.swift */; };
+		6C56A261B1244A3DAF833FB8 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 896713D0C3134BE2A029AD2D /* LocationService.swift */; };
+		C3AC3340EF9445BA8CF8B1C2 /* MultipeerSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C4B738428BA4D60AC0949FF /* MultipeerSyncService.swift */; };
+		76AE4AC882EF46A08D96F0A0 /* SyncClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20B5036C188946138FE6061D /* SyncClient.swift */; };
+		23917DE663AE47D4A947FA57 /* StaleAgeFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A363D63961884820B99DE044 /* StaleAgeFormatter.swift */; };
+		2D9D73B7DAE24214B3032CEC /* CrewJoinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F55683FEDDA5484F979F4511 /* CrewJoinView.swift */; };
+		77A196647E394058B8916FB1 /* CrewMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6D28EEE7C3492BA439B8D7 /* CrewMapView.swift */; };
+		81B17BAC91194249B2E0EF77 /* FestivalModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC7086056F694B1192FF2AB6 /* FestivalModeView.swift */; };
+		5F19EBCC76914ACDA647900F /* MemberListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F73939F74094A5491D332B5 /* MemberListView.swift */; };
+		40BB531AD25246FBBD26D5F9 /* QRCodeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D3CDA36DA2C4BE39C7621A9 /* QRCodeViews.swift */; };
+		91EF5C97CD784F12B62097F4 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9FC9D18635344E98A4CDE98 /* RootTabView.swift */; };
+		CADD05EC246D47D0AF0C8C4A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44C336AF4B0E432DA9C850D3 /* SettingsView.swift */; };
+		F3EF1DC4D9574E998EFC9E8C /* StaleAgeFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A80FFF3C7149B4958BF3F8 /* StaleAgeFormatterTests.swift */; };
+		BBEE877F9DBD466186D1989B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 122878D466974F339683D2A6 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		414BA6C8B2944BB9960F2B04 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1812209F2AAF471FB6406B03 /* CrewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewModels.swift; sourceTree = "<group>"; };
+		A57CB8906EB4465BB5BC5503 /* FestivalMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FestivalMode.swift; sourceTree = "<group>"; };
+		4613AF8F39094A678B437374 /* PlurmeetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlurmeetApp.swift; sourceTree = "<group>"; };
+		6A5985D1DA424CDDAF5121F9 /* BLEPresenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEPresenceService.swift; sourceTree = "<group>"; };
+		2145869818F747389E406126 /* CrewCrypto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewCrypto.swift; sourceTree = "<group>"; };
+		B77856C7ECD54D64B21AFFBE /* CrewSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewSessionStore.swift; sourceTree = "<group>"; };
+		B9A09D9DB9E94D7FA865E539 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		896713D0C3134BE2A029AD2D /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		3C4B738428BA4D60AC0949FF /* MultipeerSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultipeerSyncService.swift; sourceTree = "<group>"; };
+		20B5036C188946138FE6061D /* SyncClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncClient.swift; sourceTree = "<group>"; };
+		A363D63961884820B99DE044 /* StaleAgeFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaleAgeFormatter.swift; sourceTree = "<group>"; };
+		F55683FEDDA5484F979F4511 /* CrewJoinView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewJoinView.swift; sourceTree = "<group>"; };
+		CC6D28EEE7C3492BA439B8D7 /* CrewMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrewMapView.swift; sourceTree = "<group>"; };
+		BC7086056F694B1192FF2AB6 /* FestivalModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FestivalModeView.swift; sourceTree = "<group>"; };
+		0F73939F74094A5491D332B5 /* MemberListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemberListView.swift; sourceTree = "<group>"; };
+		9D3CDA36DA2C4BE39C7621A9 /* QRCodeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeViews.swift; sourceTree = "<group>"; };
+		F9FC9D18635344E98A4CDE98 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		44C336AF4B0E432DA9C850D3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F3A80FFF3C7149B4958BF3F8 /* StaleAgeFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaleAgeFormatterTests.swift; sourceTree = "<group>"; };
+		122878D466974F339683D2A6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FEEDEA28F8B946308E37B9A5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6DCDACB09118499AABFDFEC4 /* Plurmeet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Plurmeet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D19ED3D714964D61A753DBFB /* PlurmeetTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PlurmeetTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		870178E9478C4F14867E7079 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A2BC11C78434649891FB8D0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CA895F0FB552493987AD0DE2 = {
+			isa = PBXGroup;
+			children = (
+				DE589D8F74D147668DA7FE0A /* Plurmeet */,
+				8C59C1276DEC4E37A1E500C8 /* PlurmeetTests */,
+				35E923FABBEC48ADBB8647BE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		35E923FABBEC48ADBB8647BE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6DCDACB09118499AABFDFEC4 /* Plurmeet.app */,
+				D19ED3D714964D61A753DBFB /* PlurmeetTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DE589D8F74D147668DA7FE0A /* Plurmeet */ = {
+			isa = PBXGroup;
+			children = (
+				414BA6C8B2944BB9960F2B04 /* ContentView.swift */,
+				4613AF8F39094A678B437374 /* PlurmeetApp.swift */,
+				F9B22E36C9B344D39F911E8C /* Models */,
+				35410F9406904F84BBAA0203 /* Services */,
+				007D17F11C2940C3B40DA5A4 /* Utilities */,
+				6E1756000CB9442EA0050F6E /* Views */,
+				122878D466974F339683D2A6 /* Assets.xcassets */,
+				FEEDEA28F8B946308E37B9A5 /* Info.plist */,
+			);
+			path = Plurmeet;
+			sourceTree = "<group>";
+		};
+		F9B22E36C9B344D39F911E8C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1812209F2AAF471FB6406B03 /* CrewModels.swift */,
+				A57CB8906EB4465BB5BC5503 /* FestivalMode.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		35410F9406904F84BBAA0203 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6A5985D1DA424CDDAF5121F9 /* BLEPresenceService.swift */,
+				2145869818F747389E406126 /* CrewCrypto.swift */,
+				B77856C7ECD54D64B21AFFBE /* CrewSessionStore.swift */,
+				B9A09D9DB9E94D7FA865E539 /* KeychainStore.swift */,
+				896713D0C3134BE2A029AD2D /* LocationService.swift */,
+				3C4B738428BA4D60AC0949FF /* MultipeerSyncService.swift */,
+				20B5036C188946138FE6061D /* SyncClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		007D17F11C2940C3B40DA5A4 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A363D63961884820B99DE044 /* StaleAgeFormatter.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		6E1756000CB9442EA0050F6E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F55683FEDDA5484F979F4511 /* CrewJoinView.swift */,
+				CC6D28EEE7C3492BA439B8D7 /* CrewMapView.swift */,
+				BC7086056F694B1192FF2AB6 /* FestivalModeView.swift */,
+				0F73939F74094A5491D332B5 /* MemberListView.swift */,
+				9D3CDA36DA2C4BE39C7621A9 /* QRCodeViews.swift */,
+				F9FC9D18635344E98A4CDE98 /* RootTabView.swift */,
+				44C336AF4B0E432DA9C850D3 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8C59C1276DEC4E37A1E500C8 /* PlurmeetTests */ = {
+			isa = PBXGroup;
+			children = (
+				F3A80FFF3C7149B4958BF3F8 /* StaleAgeFormatterTests.swift */,
+			);
+			path = PlurmeetTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		225C4F8211984C0DB9BFE2BF /* Plurmeet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FCCDE40740134A6590E9727C /* Build configuration list for PBXNativeTarget "Plurmeet" */;
+			buildPhases = (
+				5816B5ACC52F4119A7E3EAA7 /* Sources */,
+				870178E9478C4F14867E7079 /* Frameworks */,
+				FF3D1EF977CC436F8A09EAF3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Plurmeet;
+			productName = Plurmeet;
+			productReference = 6DCDACB09118499AABFDFEC4 /* Plurmeet.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4D3786BB24754A0E8706C709 /* PlurmeetTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 325D8EB89F12460FB1E98F96 /* Build configuration list for PBXNativeTarget "PlurmeetTests" */;
+			buildPhases = (
+				597AE45008894E57A23E53D0 /* Sources */,
+				1A2BC11C78434649891FB8D0 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PlurmeetTests;
+			productName = PlurmeetTests;
+			productReference = D19ED3D714964D61A753DBFB /* PlurmeetTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E1CB2269DDC749F39C40CFE5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = BBD91C5CE62140CAAAD36820 /* Build configuration list for PBXProject "Plurmeet" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CA895F0FB552493987AD0DE2;
+			productRefGroup = 35E923FABBEC48ADBB8647BE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				225C4F8211984C0DB9BFE2BF /* Plurmeet */,
+				4D3786BB24754A0E8706C709 /* PlurmeetTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FF3D1EF977CC436F8A09EAF3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBEE877F9DBD466186D1989B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5816B5ACC52F4119A7E3EAA7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82CC97FC7DC7427CAABC7463 /* ContentView.swift in Sources */,
+				2628DB3791D94F95801F19EB /* CrewModels.swift in Sources */,
+				CF8B189B0C794E3C8241B18A /* FestivalMode.swift in Sources */,
+				41C4331C971147CDA82322B5 /* PlurmeetApp.swift in Sources */,
+				9D4C3AD8EA904E54B7F26681 /* BLEPresenceService.swift in Sources */,
+				A9CCBE7E05E7449C969E2839 /* CrewCrypto.swift in Sources */,
+				CB8AFF2C5CCF4258ADAE8700 /* CrewSessionStore.swift in Sources */,
+				BCC2CF310A7341418205038E /* KeychainStore.swift in Sources */,
+				6C56A261B1244A3DAF833FB8 /* LocationService.swift in Sources */,
+				C3AC3340EF9445BA8CF8B1C2 /* MultipeerSyncService.swift in Sources */,
+				76AE4AC882EF46A08D96F0A0 /* SyncClient.swift in Sources */,
+				23917DE663AE47D4A947FA57 /* StaleAgeFormatter.swift in Sources */,
+				2D9D73B7DAE24214B3032CEC /* CrewJoinView.swift in Sources */,
+				77A196647E394058B8916FB1 /* CrewMapView.swift in Sources */,
+				81B17BAC91194249B2E0EF77 /* FestivalModeView.swift in Sources */,
+				5F19EBCC76914ACDA647900F /* MemberListView.swift in Sources */,
+				40BB531AD25246FBBD26D5F9 /* QRCodeViews.swift in Sources */,
+				91EF5C97CD784F12B62097F4 /* RootTabView.swift in Sources */,
+				CADD05EC246D47D0AF0C8C4A /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		597AE45008894E57A23E53D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3EF1DC4D9574E998EFC9E8C /* StaleAgeFormatterTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		60503F9D1049482B9A25AB2C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9BAE2F55D50E420483D47612 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		438B14BDED73497EBDD581AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Plurmeet/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jonfu.plurmeet;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		601CAE89126F4D8DA09634FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Plurmeet/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jonfu.plurmeet;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		EC99A458C9A64082908A1698 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jonfu.plurmeet.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Plurmeet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Plurmeet";
+			};
+			name = Debug;
+		};
+		A1D077A12DFA4828B916C95C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jonfu.plurmeet.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Plurmeet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Plurmeet";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BBD91C5CE62140CAAAD36820 /* Build configuration list for PBXProject "Plurmeet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				60503F9D1049482B9A25AB2C /* Debug */,
+				9BAE2F55D50E420483D47612 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FCCDE40740134A6590E9727C /* Build configuration list for PBXNativeTarget "Plurmeet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				438B14BDED73497EBDD581AD /* Debug */,
+				601CAE89126F4D8DA09634FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		325D8EB89F12460FB1E98F96 /* Build configuration list for PBXNativeTarget "PlurmeetTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC99A458C9A64082908A1698 /* Debug */,
+				A1D077A12DFA4828B916C95C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E1CB2269DDC749F39C40CFE5 /* Project object */;
+}
